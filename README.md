@@ -1,16 +1,34 @@
-# IFRS 9 ECL Engine
+# IFRS 9 Expected Credit Loss Engine
 
 **Lifetime credit risk · Scenario-weighted impairment · Independent numerical reconstruction**
 
-An executable, auditable demonstration of how competing default and repayment risks, impairment staging, contractual amortisation and recovery assumptions combine into expected credit loss (ECL). Designed for credit risk model development and validation portfolios.
+A credit risk research and model validation project that integrates lifetime default and repayment probabilities, impairment staging, contractual exposure and recovery assumptions into scenario-weighted expected credit loss (ECL). This repository contains the independently runnable synthetic edition of the financial calculation engine.
+
+[![Synthetic ECL checks](https://github.com/Famulkalam/ifrs9-ecl-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Famulkalam/ifrs9-ecl-portfolio/actions/workflows/ci.yml)
 
 **Python 3.13 / 3.14** · NumPy + pandas · 66 regression tests · No external data or API keys
 
 > **Scope:** this edition uses eight deliberately varied fictional loans and hand-authored parameters. It is a principal-only research demonstration, not a fitted credit model, an actual provision or a production-approved IFRS 9 implementation.
 
-[Quick start](#quick-start) · [Architecture](#calculation-architecture) · [Results](#financial-results) · [Validation](#validation-and-model-risk) · [Documentation](#documentation)
+[Research scope](#historical-research-scope) · [Quick start](#quick-start) · [Architecture](#calculation-architecture) · [Results](#financial-results) · [Validation](#validation-and-model-risk) · [Documentation](#documentation)
 
 ![Synthetic portfolio dashboard: $69,900 principal, $12,741.88 weighted ECL, 18.23% coverage and 320 independent financial comparisons.](docs/assets/portfolio-overview.svg)
+
+## Historical research scope
+
+The standalone engine is part of a larger historical research project. The two editions serve different purposes: historical model development and financial validation in the private research environment; accessible, reproducible numerical demonstration here.
+
+| Historical research | Standalone demonstration |
+|:--|:--|
+| 2.25M+ development-eligible historical loans | 8 deliberately varied fictional exposures |
+| 907,904 reporting exposures; $9.51bn principal | $69,900 fictional principal |
+| 32 integrated ECL specifications | 22 financial specifications |
+| 36,316,160 loan-level numerical comparisons | 320 loan-level numerical comparisons |
+| 581 passing research tests at the reviewed checkpoint | 66 regression tests |
+
+The historical scope figures describe the separate research run; they are not reproduced by the synthetic edition. Development eligibility is not the final PD fitting sample. Numerical comparison counts are financial fields checked, not independent observations or empirical accuracy measures.
+
+[Read the historical research overview →](docs/historical_research.md)
 
 ## Quick start
 
@@ -77,6 +95,7 @@ The synthetic edition validates calculations under stated assumptions, not empir
 
 | Guide | What to read |
 |:--|:--|
+| [Historical research overview](docs/historical_research.md) | Full research scope, development decisions and residual model risk |
 | [Worked portfolio](docs/walkthrough.md) | Eight fictional cases, scenarios, loss components and sensitivities |
 | [Methodology](docs/methodology.md) | Probability model, staging and financial equations |
 | [Validation](docs/validation.md) | Numerical controls, test coverage and residual limitations |
