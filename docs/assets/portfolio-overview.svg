@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img">
+<title>Synthetic portfolio ECL dashboard</title>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1100" height="620" rx="18" fill="#f4f7fa" stroke="none"/>
+<rect x="0" y="0" width="1100" height="105" rx="18" fill="#10253c" stroke="none"/>
+<rect x="0" y="80" width="1100" height="25" rx="0" fill="#10253c" stroke="none"/>
+<text x="32" y="36" font-size="15" fill="#b9dce2" font-weight="700" text-anchor="start">CREDIT RISK  /  SYNTHETIC DEMONSTRATION</text>
+<text x="32" y="77" font-size="31" fill="#ffffff" font-weight="700" text-anchor="start">Expected credit loss | Portfolio overview</text>
+<rect x="28" y="126" width="252" height="105" rx="12" fill="#ffffff" stroke="#dbe4eb"/>
+<text x="42" y="151" font-size="12" fill="#526579" font-weight="700" text-anchor="start">OUTSTANDING PRINCIPAL</text>
+<text x="42" y="187" font-size="28" fill="#10253c" font-weight="700" text-anchor="start">$69,900</text>
+<text x="42" y="212" font-size="12" fill="#526579" font-weight="400" text-anchor="start">8 fictional loans</text>
+<rect x="292" y="126" width="252" height="105" rx="12" fill="#ffffff" stroke="#dbe4eb"/>
+<text x="306" y="151" font-size="12" fill="#526579" font-weight="700" text-anchor="start">WEIGHTED ECL</text>
+<text x="306" y="187" font-size="28" fill="#287f85" font-weight="700" text-anchor="start">$12,741.88</text>
+<text x="306" y="212" font-size="12" fill="#526579" font-weight="400" text-anchor="start">Three economic scenarios</text>
+<rect x="556" y="126" width="252" height="105" rx="12" fill="#ffffff" stroke="#dbe4eb"/>
+<text x="570" y="151" font-size="12" fill="#526579" font-weight="700" text-anchor="start">PRINCIPAL COVERAGE</text>
+<text x="570" y="187" font-size="28" fill="#10253c" font-weight="700" text-anchor="start">18.23%</text>
+<text x="570" y="212" font-size="12" fill="#526579" font-weight="400" text-anchor="start">Illustrative, not representative</text>
+<rect x="820" y="126" width="252" height="105" rx="12" fill="#ffffff" stroke="#dbe4eb"/>
+<text x="834" y="151" font-size="12" fill="#526579" font-weight="700" text-anchor="start">NUMERICAL CHALLENGE</text>
+<text x="834" y="187" font-size="28" fill="#10253c" font-weight="700" text-anchor="start">320</text>
+<text x="834" y="212" font-size="12" fill="#526579" font-weight="400" text-anchor="start">Separate financial comparisons</text>
+<rect x="28" y="251" width="520" height="315" rx="12" fill="#ffffff" stroke="#dbe4eb"/>
+<rect x="562" y="251" width="510" height="315" rx="12" fill="#ffffff" stroke="#dbe4eb"/>
+<text x="48" y="286" font-size="22" fill="#10253c" font-weight="700" text-anchor="start">Scenario impairment</text>
+<text x="48" y="307" font-size="12" fill="#526579" font-weight="400" text-anchor="start">USD  |  weights shown for three constituent scenarios</text>
+<text x="48" y="353" font-size="15" fill="#10253c" font-weight="400" text-anchor="start">Upside  30%</text>
+<rect x="184" y="338" width="217" height="20" rx="4" fill="#f4f7fa" stroke="none"/>
+<rect x="184" y="338" width="167.15" height="20" rx="4" fill="#527a9b" stroke="none"/>
+<text x="526" y="353" font-size="14" fill="#527a9b" font-weight="700" text-anchor="end">$12,324.37</text>
+<text x="48" y="405" font-size="15" fill="#10253c" font-weight="400" text-anchor="start">Baseline  40%</text>
+<rect x="184" y="390" width="217" height="20" rx="4" fill="#f4f7fa" stroke="none"/>
+<rect x="184" y="390" width="170.49" height="20" rx="4" fill="#527a9b" stroke="none"/>
+<text x="526" y="405" font-size="14" fill="#527a9b" font-weight="700" text-anchor="end">$12,570.94</text>
+<text x="48" y="457" font-size="15" fill="#10253c" font-weight="700" text-anchor="start">Weighted</text>
+<rect x="184" y="442" width="217" height="20" rx="4" fill="#f4f7fa" stroke="none"/>
+<rect x="184" y="442" width="172.81" height="20" rx="4" fill="#287f85" stroke="none"/>
+<text x="526" y="457" font-size="14" fill="#287f85" font-weight="700" text-anchor="end">$12,741.88</text>
+<text x="48" y="509" font-size="15" fill="#10253c" font-weight="400" text-anchor="start">Downside  30%</text>
+<rect x="184" y="494" width="217" height="20" rx="4" fill="#f4f7fa" stroke="none"/>
+<rect x="184" y="494" width="181.57" height="20" rx="4" fill="#ad5252" stroke="none"/>
+<text x="526" y="509" font-size="14" fill="#ad5252" font-weight="700" text-anchor="end">$13,387.29</text>
+<text x="582" y="286" font-size="22" fill="#10253c" font-weight="700" text-anchor="start">Impairment by stage</text>
+<text x="582" y="307" font-size="12" fill="#526579" font-weight="400" text-anchor="start">ECL contribution and principal-based coverage</text>
+<text x="582" y="340" font-size="13" fill="#526579" font-weight="700" text-anchor="start">Stage</text>
+<text x="861" y="340" font-size="13" fill="#526579" font-weight="700" text-anchor="end">ECL (USD)</text>
+<text x="1050" y="340" font-size="13" fill="#526579" font-weight="700" text-anchor="end">Coverage</text>
+<rect x="582" y="352" width="5" height="36" rx="2" fill="#527a9b" stroke="none"/>
+<text x="598" y="367" font-size="17" fill="#10253c" font-weight="700" text-anchor="start">Stage 1</text>
+<text x="598" y="385" font-size="12" fill="#526579" font-weight="400" text-anchor="start">3 loans</text>
+<text x="861" y="367" font-size="17" fill="#10253c" font-weight="700" text-anchor="end">$538.62</text>
+<text x="1050" y="367" font-size="17" fill="#527a9b" font-weight="700" text-anchor="end">3.39%</text>
+<path d="M582 397 L1050 397" stroke="#dbe4eb" fill="none"/>
+<rect x="582" y="412" width="5" height="36" rx="2" fill="#b48436" stroke="none"/>
+<text x="598" y="427" font-size="17" fill="#10253c" font-weight="700" text-anchor="start">Stage 2</text>
+<text x="598" y="445" font-size="12" fill="#526579" font-weight="400" text-anchor="start">4 loans</text>
+<text x="861" y="427" font-size="17" fill="#10253c" font-weight="700" text-anchor="end">$7,605.32</text>
+<text x="1050" y="427" font-size="17" fill="#b48436" font-weight="700" text-anchor="end">15.52%</text>
+<path d="M582 457 L1050 457" stroke="#dbe4eb" fill="none"/>
+<rect x="582" y="472" width="5" height="36" rx="2" fill="#ad5252" stroke="none"/>
+<text x="598" y="487" font-size="17" fill="#10253c" font-weight="700" text-anchor="start">Stage 3</text>
+<text x="598" y="505" font-size="12" fill="#526579" font-weight="400" text-anchor="start">1 loan</text>
+<text x="861" y="487" font-size="17" fill="#10253c" font-weight="700" text-anchor="end">$4,597.94</text>
+<text x="1050" y="487" font-size="17" fill="#ad5252" font-weight="700" text-anchor="end">91.96%</text>
+<path d="M582 517 L1050 517" stroke="#dbe4eb" fill="none"/>
+<text x="32" y="599" font-size="13" fill="#526579" font-weight="700" text-anchor="start">HAND-AUTHORED FICTIONAL INPUTS  •  22 specifications  •  Principal-only measurement  •  Not for accounting use</text>
+</g>
+</svg>

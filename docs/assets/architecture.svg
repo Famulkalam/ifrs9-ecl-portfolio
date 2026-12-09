@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img">
+<title>Financial calculation architecture</title>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1100" height="360" rx="18" fill="#f4f7fa" stroke="none"/>
+<text x="28" y="38" font-size="26" fill="#10253c" font-weight="700" text-anchor="start">Calculation architecture</text>
+<text x="28" y="60" font-size="15" fill="#526579" font-weight="400" text-anchor="start">Separate numerical implementations share inputs and stage assignments.</text>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#527a9b"/></marker></defs>
+<rect x="28" y="142" width="178" height="72" rx="10" fill="#ffffff" stroke="#dbe4eb"/>
+<rect x="28" y="142" width="5" height="72" rx="2" fill="#10253c" stroke="none"/>
+<text x="43" y="168" font-size="17" fill="#10253c" font-weight="700" text-anchor="start">Fictional cases</text>
+<text x="43" y="190" font-size="13" fill="#526579" font-weight="400" text-anchor="start">Loans, logits, rules</text>
+<rect x="249" y="82" width="188" height="58" rx="10" fill="#ffffff" stroke="#dbe4eb"/>
+<rect x="249" y="82" width="5" height="58" rx="2" fill="#10253c" stroke="none"/>
+<text x="264" y="108" font-size="17" fill="#10253c" font-weight="700" text-anchor="start">PD</text>
+<text x="264" y="130" font-size="13" fill="#526579" font-weight="400" text-anchor="start">Competing events</text>
+<path d="M206 178 H226 V111 H249" stroke="#527a9b" fill="none" marker-end="url(#arrow)"/>
+<path d="M437 111 H459 V141 H481" stroke="#527a9b" fill="none" marker-end="url(#arrow)"/>
+<rect x="249" y="145" width="188" height="58" rx="10" fill="#ffffff" stroke="#dbe4eb"/>
+<rect x="249" y="145" width="5" height="58" rx="2" fill="#10253c" stroke="none"/>
+<text x="264" y="171" font-size="17" fill="#10253c" font-weight="700" text-anchor="start">SICR</text>
+<text x="264" y="193" font-size="13" fill="#526579" font-weight="400" text-anchor="start">Stage policy</text>
+<path d="M206 178 H226 V174 H249" stroke="#527a9b" fill="none" marker-end="url(#arrow)"/>
+<path d="M437 174 H459 V141 H481" stroke="#527a9b" fill="none" marker-end="url(#arrow)"/>
+<rect x="249" y="208" width="188" height="58" rx="10" fill="#ffffff" stroke="#dbe4eb"/>
+<rect x="249" y="208" width="5" height="58" rx="2" fill="#10253c" stroke="none"/>
+<text x="264" y="234" font-size="17" fill="#10253c" font-weight="700" text-anchor="start">EAD</text>
+<text x="264" y="256" font-size="13" fill="#526579" font-weight="400" text-anchor="start">Principal projection</text>
+<path d="M206 178 H226 V237 H249" stroke="#527a9b" fill="none" marker-end="url(#arrow)"/>
+<path d="M437 237 H459 V141 H481" stroke="#527a9b" fill="none" marker-end="url(#arrow)"/>
+<rect x="249" y="271" width="188" height="58" rx="10" fill="#ffffff" stroke="#dbe4eb"/>
+<rect x="249" y="271" width="5" height="58" rx="2" fill="#10253c" stroke="none"/>
+<text x="264" y="297" font-size="17" fill="#10253c" font-weight="700" text-anchor="start">LGD</text>
+<text x="264" y="319" font-size="13" fill="#526579" font-weight="400" text-anchor="start">Recovery PV</text>
+<path d="M206 178 H226 V300 H249" stroke="#527a9b" fill="none" marker-end="url(#arrow)"/>
+<path d="M437 300 H459 V141 H481" stroke="#527a9b" fill="none" marker-end="url(#arrow)"/>
+<rect x="481" y="105" width="271" height="72" rx="10" fill="#ffffff" stroke="#dbe4eb"/>
+<rect x="481" y="105" width="5" height="72" rx="2" fill="#287f85" stroke="none"/>
+<text x="496" y="131" font-size="17" fill="#287f85" font-weight="700" text-anchor="start">Integrated ECL</text>
+<text x="496" y="153" font-size="13" fill="#526579" font-weight="400" text-anchor="start">Weighted loss + sensitivities</text>
+<rect x="481" y="242" width="271" height="72" rx="10" fill="#ffffff" stroke="#dbe4eb"/>
+<rect x="481" y="242" width="5" height="72" rx="2" fill="#527a9b" stroke="none"/>
+<text x="496" y="268" font-size="17" fill="#527a9b" font-weight="700" text-anchor="start">Separate reconstruction</text>
+<text x="496" y="290" font-size="13" fill="#526579" font-weight="400" text-anchor="start">Direct cash-shortfall PV</text>
+<path d="M117 214 V331 H463 V278 H481" stroke="#527a9b" fill="none" marker-end="url(#arrow)"/>
+<rect x="803" y="152" width="269" height="82" rx="10" fill="#ffffff" stroke="#dbe4eb"/>
+<rect x="803" y="152" width="5" height="82" rx="2" fill="#287f85" stroke="none"/>
+<text x="818" y="178" font-size="17" fill="#287f85" font-weight="700" text-anchor="start">Reconcile &amp; challenge</text>
+<text x="818" y="200" font-size="13" fill="#526579" font-weight="400" text-anchor="start">40 financial fields per loan</text>
+<path d="M752 141 L803 174" stroke="#527a9b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M752 278 L803 212" stroke="#527a9b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+</g>
+</svg>

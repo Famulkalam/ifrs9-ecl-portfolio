@@ -1,0 +1,5 @@
+# Direct runtime versions by tested interpreter family; transitive dependencies are not locked.
+numpy==2.3.5; python_version == "3.13"
+pandas==2.2.3; python_version == "3.13"
+numpy==2.5.5; python_version == "3.14"
+pandas==2.3.3; python_version == "3.14"

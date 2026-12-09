@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="670" viewBox="0 0 1100 670" role="img">
+<title>Selected synthetic ECL sensitivity results</title>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1100" height="670" rx="18" fill="#f4f7fa" stroke="none"/>
+<text x="30" y="41" font-size="28" fill="#10253c" font-weight="700" text-anchor="start">What changes the synthetic ECL?</text>
+<text x="30" y="66" font-size="15" fill="#526579" font-weight="400" text-anchor="start">Selected alternatives  |  Central: $12,741.88  |  Change in USD</text>
+<path d="M336.0 92 L336.0 602" stroke="#dbe4eb" fill="none"/>
+<text x="336.0" y="622" font-size="13" fill="#526579" font-weight="400" text-anchor="middle">-2,000</text>
+<path d="M420.0 92 L420.0 602" stroke="#527a9b" fill="none"/>
+<text x="420.0" y="622" font-size="13" fill="#526579" font-weight="400" text-anchor="middle">0</text>
+<path d="M504.0 92 L504.0 602" stroke="#dbe4eb" fill="none"/>
+<text x="504.0" y="622" font-size="13" fill="#526579" font-weight="400" text-anchor="middle">+2,000</text>
+<path d="M588.0 92 L588.0 602" stroke="#dbe4eb" fill="none"/>
+<text x="588.0" y="622" font-size="13" fill="#526579" font-weight="400" text-anchor="middle">+4,000</text>
+<path d="M672.0 92 L672.0 602" stroke="#dbe4eb" fill="none"/>
+<text x="672.0" y="622" font-size="13" fill="#526579" font-weight="400" text-anchor="middle">+6,000</text>
+<path d="M756.0 92 L756.0 602" stroke="#dbe4eb" fill="none"/>
+<text x="756.0" y="622" font-size="13" fill="#526579" font-weight="400" text-anchor="middle">+8,000</text>
+<path d="M840.0 92 L840.0 602" stroke="#dbe4eb" fill="none"/>
+<text x="840.0" y="622" font-size="13" fill="#526579" font-weight="400" text-anchor="middle">+10,000</text>
+<path d="M924.0 92 L924.0 602" stroke="#dbe4eb" fill="none"/>
+<text x="924.0" y="622" font-size="13" fill="#526579" font-weight="400" text-anchor="middle">+12,000</text>
+<text x="30" y="122" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">Conservative staging</text>
+<rect x="420.0" y="105" width="489.46" height="22" rx="4" fill="#ad5252" stroke="none"/>
+<text x="1070" y="122" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">+11,653.91</text>
+<text x="30" y="163" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">Late bucket as Stage 3</text>
+<rect x="420.0" y="146" width="489.46" height="22" rx="4" fill="#ad5252" stroke="none"/>
+<text x="1070" y="163" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">+11,653.91</text>
+<text x="30" y="204" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">Latest-score substitution</text>
+<rect x="420.0" y="187" width="168.94" height="22" rx="4" fill="#ad5252" stroke="none"/>
+<text x="1070" y="204" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">+4,022.27</text>
+<text x="30" y="245" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">Constant principal</text>
+<rect x="420.0" y="228" width="97.2" height="22" rx="4" fill="#ad5252" stroke="none"/>
+<text x="1070" y="245" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">+2,314.28</text>
+<text x="30" y="286" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">Adverse scenario weights</text>
+<rect x="420.0" y="269" width="11.32" height="22" rx="4" fill="#ad5252" stroke="none"/>
+<text x="1070" y="286" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">+269.56</text>
+<text x="30" y="327" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">24-month recovery delay</text>
+<rect x="420.0" y="310" width="7.84" height="22" rx="4" fill="#ad5252" stroke="none"/>
+<text x="1070" y="327" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">+186.78</text>
+<text x="30" y="368" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">Alternative recovery rate</text>
+<rect x="415.11" y="351" width="4.89" height="22" rx="4" fill="#287f85" stroke="none"/>
+<text x="1070" y="368" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">-116.51</text>
+<text x="30" y="409" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">After-payment EAD</text>
+<rect x="410.6" y="392" width="9.4" height="22" rx="4" fill="#287f85" stroke="none"/>
+<text x="1070" y="409" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">-223.87</text>
+<text x="30" y="450" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">Immediate recovery</text>
+<rect x="410.52" y="433" width="9.48" height="22" rx="4" fill="#287f85" stroke="none"/>
+<text x="1070" y="450" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">-225.64</text>
+<text x="30" y="491" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">Zero maturity loss</text>
+<rect x="381.65" y="474" width="38.35" height="22" rx="4" fill="#287f85" stroke="none"/>
+<text x="1070" y="491" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">-912.99</text>
+<text x="30" y="532" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">Zero terminal loss</text>
+<rect x="355.49" y="515" width="64.51" height="22" rx="4" fill="#287f85" stroke="none"/>
+<text x="1070" y="532" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">-1,536.03</text>
+<text x="30" y="573" font-size="16" fill="#10253c" font-weight="400" text-anchor="start">Recast payments</text>
+<rect x="335.4" y="556" width="84.6" height="22" rx="4" fill="#287f85" stroke="none"/>
+<text x="1070" y="573" font-size="16" fill="#10253c" font-weight="700" text-anchor="end">-2,014.34</text>
+<text x="30" y="650" font-size="14" fill="#526579" font-weight="400" text-anchor="start">Hypothetical alternatives, not additive effects, forecasts or confidence intervals.</text>
+</g>
+</svg>
